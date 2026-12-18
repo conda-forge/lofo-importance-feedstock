@@ -1,13 +1,13 @@
 {% set name = "lofo-importance" %}
-{% set version = "0.3.5" %}
+{% set version = "0.4.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 69562adf56d401a53d48c8210d0fcd68de6e04f4af37d7c2b0c75578f46313be
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 026a55ce91edb9d39f09b8a6e7e22817faa3001b07d85476a0025870823a65c7
 
 build:
   noarch: python
